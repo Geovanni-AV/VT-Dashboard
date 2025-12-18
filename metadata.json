@@ -1,0 +1,5 @@
+{
+  "name": "VERSE Industrial Dashboard",
+  "description": "A high-fidelity, responsive industrial monitoring dashboard featuring real-time data visualization for Energy, Water, Gas, and AI Insights. Includes Dark/Light mode and English/Spanish localization.",
+  "requestFramePermissions": []
+}
